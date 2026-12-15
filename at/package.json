@@ -1,0 +1,52 @@
+{
+  "name": "techcad-pro",
+  "version": "7.4.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "node build.js",
+    "dist:win": "node build.js"
+  },
+  "build": {
+    "appId": "com.techcad.pro",
+    "productName": "TechCAD Pro",
+    "directories": {
+      "output": "Kurulumlar"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "updater.js",
+      "guncelleme-adresi.txt",
+      "TechCAD_Pro.html",
+      "TechCAD_Pro.ico"
+    ],
+    "icon": "build/icon.ico",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "TechCAD_Pro_Windows_Kurulum_${version}.exe",
+      "deleteAppDataOnUninstall": true
+    }
+  },
+  "devDependencies": {
+    "canvas": "^3.1.0",
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3",
+    "pngjs": "^7.0.0",
+    "rcedit": "^3.0.1",
+    "sharp": "^0.35.3"
+  }
+}

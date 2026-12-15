@@ -1,0 +1,8 @@
+{
+  "version": "7.4.0",
+  "buildDate": "2026-12-10T15:51:49.424Z",
+  "sha256": "7d9b74b5a7f5be3611d9b7004b1b35e41e55ac001868aca85f6e694f0ba8a4a2",
+  "size": 78688252,
+  "notes": "Köşe yumuşatma eklendi: köşeye sağ tıkla, 1-100 oranı, yumuşak geçiş; SVG/DXF dışa aktarma destekli.",
+  "installerUrl": "TechCAD_Pro_Windows_Kurulum_7.4.0.exe"
+}
